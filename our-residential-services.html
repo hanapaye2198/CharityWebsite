@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Residential Services • Matthews Home Group Foundation</title>
+
+  <!-- Your main stylesheet with the provided theme -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="logoo.ico">
+
+  <!-- Optional fonts to match look & weight -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    /* ================================
+       PAGE-SPECIFIC ADD-ONS
+       (keeps your base CSS intact)
+    ==================================*/
+
+    /* Buttons: yellow accent (matches screenshot) */
+    .btn-yellow{background:var(--accent);color:#fff;box-shadow:var(--shadow-sm)}
+    .btn-yellow:hover{background:#e67e22;transform:translateY(-2px);box-shadow:var(--shadow-md)}
+    .btn-upper{text-transform:uppercase;letter-spacing:.3px;font-weight:700}
+
+    /* Section spacing tweaks */
+    .rs-section{padding:70px 0}
+    .rs-muted{background:linear-gradient(180deg, rgba(255,209,102,0.30) 0%, rgba(255,209,102,0.18) 100%)}
+
+    /* Hero: text left, image right */
+    .rs-hero .wrap{
+      display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center
+    }
+    .rs-hero h2{margin-bottom:14px}
+    .rs-hero p{margin-bottom:12px;color:var(--dark)}
+    .rs-hero .hero-media{
+      border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);position:relative
+    }
+    .rs-hero .hero-media img{display:block;width:100%;height:auto}
+
+    /* “OUR RESIDENTIAL SERVICES” band */
+    .rs-band .band-title{
+      text-align:center;font-weight:800;letter-spacing:.06em;color:var(--dark);
+      margin:0 0 24px
+    }
+
+    /* Service cards */
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .service-card{
+      background:#fff;border-radius:var(--radius);box-shadow:var(--shadow-md);overflow:hidden;display:flex;flex-direction:column
+    }
+    .service-thumb{height:180px;overflow:hidden}
+    .service-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+    .service-body{padding:18px 18px 10px}
+    .service-body h3{margin:0 0 10px;color:var(--primary)}
+    .service-body p{color:var(--gray)}
+    .service-actions{padding:16px 18px 20px}
+    .service-actions .btn{width:100%}
+
+    /* Team section */
+    .team-grid{display:grid;grid-template-columns:1fr;gap:18px}
+    .team-photo{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-md)}
+    .team-photo img{display:block;width:100%;height:auto}
+    .center{display:flex;justify-content:center;margin-top:16px}
+
+    /* Two info cards (Learn more / Admissions) */
+    .info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+    .info-card{
+      background:#fff;border-radius:18px;box-shadow:var(--shadow-md);padding:26px 26px 22px
+    }
+    .info-card h3{margin:0 0 10px}
+    .info-card p{margin:0 0 16px;color:var(--dark)}
+    .info-card .btn{min-width:180px}
+
+    /* CTA bar (yellow) */
+    .cta-bar{background:var(--accent-light);padding:46px 0;text-align:center}
+    .cta-bar h2{margin-bottom:16px}
+    .cta-bar .cta-buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+    .cta-bar .btn{min-width:160px}
+
+    /* Responsive */
+    @media (max-width:1024px){
+      .services-grid{grid-template-columns:repeat(2,1fr)}
+      .info-grid{grid-template-columns:1fr}
+      .rs-hero .wrap{grid-template-columns:1fr;gap:24px}
+    }
+    @media (max-width:640px){
+      .services-grid{grid-template-columns:1fr}
+      .rs-section{padding:56px 0}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header (reuses your theme components) -->
+  <header>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-container">
+      <div class="search-container">
+        <span class="search-icon"><i class="fas fa-search"></i></span>
+        <input type="text" placeholder="Search..." class="search-input">
+      </div>
+      <div class="top-links">
+        <a href="#" class="top-link">Program & Events Calendar</a>
+        <a href="#" class="btn-volunteer">VOLUNTEER</a>
+        <a href="donation.php" class="btn-donate">DONATE</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navbar -->
+  <div class="main-navbar">
+    <div class="container navbar-container">
+      <div class="logo">
+        <img src="matthome-01.png" alt="Logo">
+        <div class="logo-text">
+          <h1>Matthews <span>Home</span></h1>
+          <p>Group Foundation International Inc.</p>
+        </div>
+      </div>
+      
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span class="menu-icon"></span>
+      </button>
+      
+      <nav class="main-nav">
+        <ul>
+          <li class="dropdown">
+            <a href="#">
+              Homecare Services
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="the-residence.html">The Residence</a>
+              <a href="our-residential-services.html">Our Residential Services</a>
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a href="#">
+              About Us
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="#">Our Story</a>
+              <a href="#">Leadership</a>
+              <a href="#">Annual Reports</a>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#">
+              The Foundation
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="way-to-give.html">Ways to Give</a>
+              <a href="event.html">Events</a>
+              <a href="sponsor.html">Sponsorships</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+
+  <!-- HERO -->
+  <section class="rs-hero rs-section">
+    <div class="container">
+      <div class="wrap">
+        <div>
+          <h2 class="section-title text-left">Our Residential Services</h2>
+          <p>In our residence, we provide various programs for residency that provides continues survival and life skills training. Our goal is to provide the best quality of life to our residents and their families as they go through this part of their journey..</p>
+        </div>
+        <div class="hero-media">
+          <!-- Replace with your actual image -->
+          <img src="image/full-shot-mother-girl-walking-nature.jpg" alt="Residents and garden at the residence">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR RESIDENTIAL SERVICES BAND -->
+  <section class="rs-section rs-muted">
+    <div class="container">
+      <h4 class="band-title">OUR RESIDENTAL SERVICES:</h4>
+
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <article class="service-card">
+          <div class="service-thumb">
+            <img src="images/service-endoflife.jpg" alt="Welcome sign at Matthews House">
+          </div>
+          <div class="service-body">
+            <h3>End of Life Care</h3>
+            <p>We provide patients who are at the end of life with holistic care, including pain and symptom management, emotional, psychological, and spiritual care. View our residence page to learn more about our amenities.</p>
+          </div>
+          <div class="service-actions">
+            <a href="the-residence.html" class="btn btn-yellow btn-upper">The Residence</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="service-card">
+          <div class="service-thumb">
+            <img src="images/service-pain.jpg" alt="Comfortable room at the residence">
+          </div>
+          <div class="service-body">
+            <h3>Pain &amp; Symptom Management</h3>
+            <p>Patients with palliative illnesses are admitted to our residence if they are having challenges with symptom management at home. Our clinical staff will work with them to provide solutions and strategies to their symptom issues so they can be as comfortable as possible when they return home.</p>
+          </div>
+          <div class="service-actions">
+            <a href="admissions.html" class="btn btn-yellow btn-upper">Admissions &amp; Referrals</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="service-card">
+          <div class="service-thumb">
+            <img src="images/service-caregiver.jpg" alt="Caregiver holding hands">
+          </div>
+          <div class="service-body">
+            <h3>Caregiver Relief</h3>
+            <p>Allows caregivers of palliative clients to take a week for themselves to rest and relieve burnout while knowing their loved one is being well cared for at our residence.</p>
+          </div>
+          <div class="service-actions">
+            <a href="caregiver-support.html" class="btn btn-yellow btn-upper">Caregiver Support</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR TEAM -->
+  <section class="rs-section">
+    <div class="container">
+      <h3 class="section-title">Our Team:</h3>
+      <div class="team-grid">
+        <p>Our care team includes a Nursing Manager, Palliative Care Physicians, and Nurses and PSW’s who are here for you 24 hours a day. The care team also includes social workers and counsellors who are here to support you. The team develops an individualized care plan that meets your personal goals of care, values, and wishes ensuring you receive compassionate and quality care. Our residents and their families are further supported by trained volunteers. The home-like atmosphere of the residence provides a safe, comforting and relaxing environment for the resident and guests.</p>
+        <p>Family members and residents are encouraged to connect with and call upon our support staff members.</p>
+
+        <div class="team-photo">
+          <!-- Replace with your actual team image -->
+          <img src="images/team-banner.jpg" alt="Team members holding informational signs">
+        </div>
+
+        <div class="center">
+          <a href="team.html" class="btn btn-yellow btn-upper">Meet Our Team</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TWO INFO CARDS -->
+  <section class="rs-section">
+    <div class="container info-grid">
+      <div class="info-card">
+        <h3>Did you know that we offer programs that can help you live life fully while navigating your illness?</h3>
+        <p>Whether you are looking for access to community resources, grief support or workshops and education sessions, all of our programs are facilitated by our professional staff and trained volunteers.</p>
+        <a href="programs.html" class="btn btn-outline">Learn More</a>
+      </div>
+
+      <div class="info-card">
+        <h3>Interested in referring a client to our facility?</h3>
+        <p>Our Intake and Assessment team are here to assist you.</p>
+        <a href="admissions.html" class="btn btn-yellow btn-upper">Admissions &amp; Referrals</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAR -->
+  <section class="cta-bar">
+    <div class="container">
+      <h2>Let's walk the journey together.</h2>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn btn-outline">Contact Us</a>
+        <a href="donation.php" class="btn btn-yellow btn-upper">Donate Today</a>
+        <a href="volunteer.html" class="btn btn-outline">Get Involved</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (reuse your themed footer structure) -->
+  <footer class="custom-footer">
+    <div class="container footer-grid">
+      <div class="footer-logo-section">
+        <img src="matthome-011.png" alt="Matthews Home Group" class="footer-logo">
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="X / Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Accessibility Information</a></li>
+          <li><a href="strategic-plan.html">Strategic Plan</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="footer-divider">
+
+    <div class="container footer-bottom-contact row-layout">
+      <div class="footer-address">
+        <p><strong>Residential &amp; Community Hospice</strong><br>
+          Matthews Home Group Foundation location Block 3 Lot 13,<br>
+          Berry Street, Phase 4, Ciudad de Esperanza
+        </p>
+      </div>
+      <div class="footer-contact-info">
+        <div class="contact-row">
+          <div><strong>Phone:</strong></div><div>(705) 435-7218</div>
+          <div><strong>Fax:</strong></div><div>(705) 435-2755</div>
+          <div><strong>Email:</strong></div><div><a href="mailto:communications@matthews.house">communications@matthews.house</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-copyright">
+      <p>&copy;<span id="yr"></span> Matthews Home Group Foundation</p>
+    </div>
+  </footer>
+
+  <script>
+    // year
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    // mobile nav toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mainNav = document.getElementById('mainNav');
+    menuBtn.addEventListener('click',()=>{ menuBtn.classList.toggle('active'); mainNav.classList.toggle('active'); });
+
+    // dropdowns on mobile tap
+    document.querySelectorAll('.dropdown > a').forEach(a=>{
+      a.addEventListener('click', e=>{
+        if(window.innerWidth<=768){ e.preventDefault(); a.parentElement.classList.toggle('active'); }
+      });
+    });
+  </script>
+</body>
+</html>

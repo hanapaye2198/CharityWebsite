@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events • Matthews Home Group Foundation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+   <link rel="icon" type="image/x-icon" href="logoo.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+<style>
+  /* Reuse your theme CSS here (same as above) */
+  /* ... (paste same base CSS from the first file) ... */
+
+  /* Minimal add-ons for Events */
+  .filters{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0 24px}
+  .filter-chip{border:1px solid var(--light-gray);padding:8px 14px;border-radius:50px;background:#fff;cursor:pointer}
+  .filter-chip.active{background:rgba(0,91,130,.08);border-color:var(--primary);color:var(--primary);font-weight:600}
+  .events-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+  .event-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow-md);overflow:hidden;display:flex;flex-direction:column}
+  .event-card img{width:100%;height:180px;object-fit:cover}
+  .event-card .content{padding:18px}
+  .meta{display:flex;gap:10px;flex-wrap:wrap;color:var(--gray);font-size:.9rem;margin-bottom:10px}
+  .meta span{display:inline-flex;align-items:center;gap:6px}
+  .event-card .actions{padding:16px 18px;border-top:1px solid var(--light-gray);display:flex;gap:10px}
+  .calendar-cta{background:linear-gradient(135deg,var(--primary-light),var(--primary));color:#fff;border-radius:var(--radius);padding:24px;display:flex;justify-content:space-between;flex-wrap:wrap;align-items:center;gap:12px;margin-top:28px}
+</style>
+</head>
+<body>
+  <!-- You can copy the same header markup from ways-to-give.html -->
+ <header>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-container">
+      <div class="search-container">
+        <span class="search-icon"><i class="fas fa-search"></i></span>
+        <input type="text" placeholder="Search..." class="search-input">
+      </div>
+      <div class="top-links">
+        <a href="#" class="top-link">Program & Events Calendar</a>
+        <a href="#" class="btn-volunteer">VOLUNTEER</a>
+        <a href="donation.php" class="btn-donate">DONATE</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navbar -->
+  <div class="main-navbar">
+    <div class="container navbar-container">
+      <div class="logo">
+        <img src="matthome-01.png" alt="Logo">
+        <div class="logo-text">
+          <h1>Matthews <span>Home</span></h1>
+          <p>Group Foundation International Inc.</p>
+        </div>
+      </div>
+      
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span class="menu-icon"></span>
+      </button>
+      
+      <nav class="main-nav">
+        <ul>
+          <li class="dropdown">
+            <a href="#">
+              Homecare Services
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="the-residence.html">The Residence</a>
+              <a href="our-residential-services.html">Our Residential Services</a>
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a href="#">
+              About Us
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="#">Our Story</a>
+              <a href="#">Leadership</a>
+              <a href="#">Annual Reports</a>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#">
+              The Foundation
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+                 <a href="way-to-give.html">Ways to Give</a>
+              <a href="event.html">Events</a>
+              <a href="sponsor.html">Sponsorships</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+  <main class="section">
+    <div class="container">
+      <h2 class="section-title">Events</h2>
+      <p style="text-align:center;max-width:760px;margin:0 auto 18px">Join our upcoming activities. Your presence and support make a huge difference!</p>
+
+      <div class="filters" id="filters">
+        <button class="filter-chip active" data-filter="all">All</button>
+        <button class="filter-chip" data-filter="fundraiser">Fundraisers</button>
+        <button class="filter-chip" data-filter="community">Community</button>
+        <button class="filter-chip" data-filter="training">Training & Talks</button>
+      </div>
+
+      <div class="events-grid" id="eventsGrid">
+        <!-- Event 1 -->
+        <article class="event-card" data-type="fundraiser">
+          <img src="images/event-1.jpg" alt="Charity Fun Run">
+          <div class="content">
+            <h3>Charity Fun Run 2025</h3>
+            <div class="meta">
+              <span>📅 Nov 22, 2025</span>
+              <span>📍 Digos City Park</span>
+            </div>
+            <p>Lace up for a 3K/5K run to raise funds for resident care and utilities.</p>
+          </div>
+          <div class="actions">
+            <a href="donation.php?event=funrun" class="btn btn-primary">Donate</a>
+            <a href="#" class="btn btn-outline">Details</a>
+          </div>
+        </article>
+
+        <!-- Event 2 -->
+        <article class="event-card" data-type="community">
+          <img src="images/event-2.jpg" alt="Community Outreach">
+          <div class="content">
+            <h3>Community Outreach Day</h3>
+            <div class="meta">
+              <span>📅 Oct 12, 2025</span>
+              <span>📍 Barangay Matti Center</span>
+            </div>
+            <p>Free checkups, counseling, and livelihood orientation for families.</p>
+          </div>
+          <div class="actions">
+            <a href="#" class="btn btn-secondary">Volunteer</a>
+            <a href="#" class="btn btn-outline">Details</a>
+          </div>
+        </article>
+
+        <!-- Event 3 -->
+        <article class="event-card" data-type="training">
+          <img src="images/event-3.jpg" alt="Caregiving Workshop">
+          <div class="content">
+            <h3>Caregiving Basics Workshop</h3>
+            <div class="meta">
+              <span>📅 Sep 28, 2025</span>
+              <span>📍 Foundation Hall</span>
+            </div>
+            <p>Learn practical caregiving skills from our licensed partners.</p>
+          </div>
+          <div class="actions">
+            <a href="#" class="btn btn-accent">Register</a>
+            <a href="#" class="btn btn-outline">Details</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="calendar-cta">
+        <div>
+          <h3 style="margin:0 0 6px">Program & Events Calendar</h3>
+          <p style="margin:0;opacity:.9">Sync our schedule so you won’t miss an activity.</p>
+        </div>
+        <div>
+          <a href="#" class="btn btn-outline">Download .ics</a>
+          <a href="#" class="btn btn-primary">Add to Google Calendar</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER (reuse from ways-to-give.html) -->
+
+  <script>
+    // simple client-side filter
+    const chips = document.querySelectorAll('.filter-chip');
+    const cards = document.querySelectorAll('.event-card');
+    chips.forEach(ch=>{
+      ch.addEventListener('click',()=>{
+        chips.forEach(c=>c.classList.remove('active'));
+        ch.classList.add('active');
+        const f = ch.dataset.filter;
+        cards.forEach(card=>{
+          card.style.display = (f==='all' || card.dataset.type===f) ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>

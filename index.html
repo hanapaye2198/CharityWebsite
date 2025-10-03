@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matthews Home Group Foundation</title>
+    <link rel="icon" type="image/x-icon" href="logoo.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .foundation-cover {
+  position: relative;
+  height: 100vh;
+  background: url("image/group-sad-kids-sitting-park.jpg") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: left;
+  color: #fff;
+  padding: 0 15px;
+}
+
+.foundation-cover .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.foundation-content {
+  position: relative;
+  max-width: 900px;
+  z-index: 2;
+}
+
+/* Title */
+.foundation-content h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+/* Intro paragraph (dagko ug readable) */
+.foundation-content p.intro {
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* Supporting details (gagmai na lang) */
+.foundation-content p.details {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  color: #ddd;
+}
+
+
+
+  </style>
+</head>
+<body>
+<!-- Combined Top Bar + Main Navbar -->
+<header>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-container">
+      <div class="search-container">
+        <span class="search-icon"><i class="fas fa-search"></i></span>
+        <input type="text" placeholder="Search..." class="search-input">
+      </div>
+      <div class="top-links">
+        <a href="#" class="top-link">Program & Events Calendar</a>
+        <a href="#" class="btn-volunteer">VOLUNTEER</a>
+        <a href="donation.php" class="btn-donate">DONATE</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navbar -->
+  <div class="main-navbar">
+    <div class="container navbar-container">
+      <div class="logo">
+        <img src="matthome-01.png" alt="Logo">
+        <div class="logo-text">
+          <h1>Matthews <span>Home</span></h1>
+          <p>Group Foundation International Inc.</p>
+        </div>
+      </div>
+      
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span class="menu-icon"></span>
+      </button>
+      
+      <nav class="main-nav">
+        <ul>
+          <li class="dropdown">
+            <a href="#">
+              Homecare Services
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="the-residence.html">The Residence</a>
+              <a href="our-residential-services.html">Our Residential Services</a>
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a href="#">
+              About Us
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="#">Our Story</a>
+              <a href="#">Leadership</a>
+              <a href="#">Annual Reports</a>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#">
+              The Foundation
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="way-to-give.html">Ways to Give</a>
+              <a href="event.html">Events</a>
+              <a href="sponsor.html">Sponsorships</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<!-- Full Page Cover Section -->
+<section class="foundation-cover">
+  <div class="overlay"></div>
+  <div class="foundation-content">
+    <h2>Matthews Home Group Foundation</h2>
+    <p class="intro">
+      Matthews Home Group Foundation is dedicated to providing 
+      <strong>home care services</strong>, raising funds and awareness to support compassionate care 
+      to those who are living with <strong>learning disabilities</strong>, their caregivers and family, 
+      and those who are in need of services and consultation.
+    </p>
+
+    <p class="details">
+      Your generosity, through a <strong>donation</strong>, attending or sponsoring an event, 
+      directly supports Matthews Home programs and services. Each year, Matthews House Hospice Foundation 
+      must raise over <strong>Php 5 million</strong> to continue to support its services and projects.
+    </p>
+    <p class="details">
+      All donations are directed through the Matthews Home Group Foundation 
+      duly registered under <strong>Securities and Exchange Commission</strong>.
+    </p>
+
+    <a href="#donate" class="btn-donate">Donate Now</a>
+  </div>
+</section>
+
+<!-- Support Compassionate Care Section -->
+<section class="support-care">
+  <div class="container">
+    <h2 class="section-title">Support Compassionate Care</h2>
+    <div class="care-grid">
+      <div class="care-card">
+        <div class="icon">
+          <img src="image/volunteer.png" alt="Donate Icon">
+        </div>
+        <h3>Donate</h3>
+        <p>Support Matthews Home Group Foundation and your community by making a one-time or monthly donation today! Monthly donations provide consistent funds that enable us to plan ahead for the benefit of our residents, their families, and our community.</p>
+        <a href="donation.php" class="btn btn-care">DONATE</a>
+      </div>
+
+      <div class="care-card">
+        <div class="icon">
+          <img src="image/ngo.png" alt="Memory Icon">
+        </div>
+        <h3>Donate for Home Building</h3>
+        <p>Matthews Home Group desires the need to permanently put up a fix home for its residents and planning to acquire a house and lot intended to be its main facility and residence.</p>
+        <a href="donation.php" class="btn btn-care">DONATE FOR HOUSING</a>
+      </div>
+
+      <div class="care-card">
+        <div class="icon">
+          <img src="image/help.png" alt="Flower Wall Icon">
+        </div>
+        <h3>Purchase an Apparel</h3>
+        <p>Matthews Home Group designed apparels in the reception area is not only breathtakingly beautiful, it also has special meaning here at Matthews. These apparels are meant to advertise Matthews home and its services.</p>
+        <a href="#" class="btn btn-care">PURCHASE AN APPAREL</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Impact of Your Donation Section -->
+<section class="impact-donation">
+  <div class="container impact-container">
+    <div class="impact-left">
+      <img src="image/graphics.png" alt="Donation Impact Pie Chart">
+    </div>
+    <div class="impact-right">
+      <h2 class="section-title text-left" style="color: white;">Impact of Your Donation</h2>
+      <ul class="impact-list">
+        <li>
+          <strong>Compassionate Care:</strong>
+          <span>Supports the purchase of personal care items, medical supplies & equipment.</span>
+        </li>
+        <li>
+          <strong>Education & Awareness:</strong>
+          <span>Increases awareness of our programs and services amongst the community.</span>
+        </li>
+        <li>
+          <strong>Business Necessities:</strong>
+          <span>Supports everyday business costs; such as human resources and accounting.</span>
+        </li>
+        <li>
+          <strong>Home-like Hospitality:</strong>
+          <span>Helps cover the cost of laundry, food, kitchen supplies and equipment.</span>
+        </li>
+        <li>
+          <strong>Comfort Essentials:</strong>
+          <span>Helps cover the costs of a comfortable and clean environment.</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Fundraising Events Section -->
+<section class="fundraising-events">
+  <div class="container events-container">
+    <div class="events-image">
+      <img src="image/man-holding-coins-palm.jpg" alt="Fundraising Dinner Setup">
+    </div>
+    <div class="events-content">
+      <h2>Attend our <strong>Fundraising Events</strong></h2>
+      <p>Matthews Home Group Foundation hosts signature events to raise funds: Hike for Matthews Home, Annual Golf Tournament, and our Giving Hearts Gala, etc</p>
+      <a href="#" class="btn btn-primary">FUNDRAISING EVENTS</a>
+    </div>
+  </div>
+</section>
+
+<!-- Board of Directors Section -->
+<section class="board-directors">
+  <div class="container">
+    <p class="board-label">ORGANIZATIONAL STRUCTURE</p>
+    <h2 class="section-title">Matthews Home Group Foundation</h2>
+    <div class="board-grid">
+      <div class="org-chart">
+        <img src="image/matthewhomegroupfoundation.png" alt="Organizational Structure of Matthews Home Group Foundation">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Foundation Reports Section -->
+<section class="foundation-reports">
+  <div class="container reports-grid">
+    <div class="report-card">
+      <h1>Foundation Annual Reports</h1>
+      <p class="coming-soon">Coming soon</p>
+    </div>
+    <div class="report-card">
+      <h1>Foundation Audited Financials</h1>
+      <p class="coming-soon">Coming soon</p>
+    </div>
+  </div>
+</section>
+
+<!-- Journey CTA Section -->
+<section class="journey-cta">
+  <div class="container">
+    <h2>Let's walk the journey together.</h2>
+    <div class="cta-buttons">
+      <a href="#contact" class="btn btn-accent">Contact Us</a>
+      <a href="#donate" class="btn btn-accent">Donate Today</a>
+      <a href="#volunteer" class="btn btn-accent">Get Involved</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="custom-footer">
+  <div class="container footer-grid">
+    <div class="footer-logo-section">
+      <img src="matthome-011.png" alt="Matthews Home Group" class="footer-logo">
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Accessibility Information</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <hr class="footer-divider">
+  <div class="container footer-bottom-contact">
+    <div class="footer-address">
+      <p><strong>Residential &amp; Community Hospice</strong><br>
+      Matthews Home Group Foundation location Block 3 Lot 13, <br>
+     Berry Street , Phase 4, Ciudad de Esperanza</p>
+    </div>
+    <div class="footer-contact-info">
+      <div class="contact-row">
+        <div><strong>Phone:</strong> </div>
+        <div><strong>Fax:</strong></div>
+        <div><strong>Email:</strong> <a href="mailto:communications@matthews.house"></a></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-copyright">
+    <p>&copy;2025 Matthews Home Group Foundation<br>
+     Matthews Home Group Foundation location Block 3 Lot 13, Berry Street , Phase 4, Ciudad de Esperanza<br>
+    </p>
+  </div>
+</footer>
+
+<script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const nav = document.querySelector('.main-nav');
+    
+    mobileMenuBtn.addEventListener('click', () => {
+        mobileMenuBtn.classList.toggle('active');
+        nav.classList.toggle('active');
+    });
+    
+    // Dropdown menu for mobile
+    document.querySelectorAll('.dropdown > a').forEach(link => {
+        link.addEventListener('click', function(e) {
+            if (window.innerWidth < 768) {
+                e.preventDefault();
+                this.parentElement.classList.toggle('active');
+            }
+        });
+    });
+</script>
+</body>
+</html>

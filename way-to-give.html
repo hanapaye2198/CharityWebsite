@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ways to Give • Matthews Home Group Foundation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="logoo.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+   
+
+    /* === SMALL ADD-ONS FOR THIS PAGE ONLY === */
+    .hero{background:linear-gradient(135deg,var(--light) 0%,var(--light-gray) 100%);padding:60px 0}
+    .hero-wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+    .pill{display:inline-block;background:rgba(0,91,130,.08);color:var(--primary);padding:6px 12px;border-radius:50px;font-weight:600;font-size:.85rem}
+    .grid{display:grid;gap:24px}
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    .card{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow-md);padding:24px;transition:var(--transition)}
+    .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+    .badge{display:inline-block;padding:6px 10px;border-radius:50px;font-size:.8rem;font-weight:700}
+    .badge-green{background:rgba(106,172,58,.12);color:var(--secondary)}
+    .list-check{padding-left:0}
+    .list-check li{display:flex;gap:10px;margin-bottom:10px}
+    .list-check li::before{content:"✓";color:var(--secondary);font-weight:700}
+    .divider{height:1px;background:var(--light-gray);margin:24px 0;border:none}
+    .donate-cta{display:flex;gap:12px;flex-wrap:wrap}
+    
+  </style>
+</head>
+<body>
+  <!-- Header -->
+<header>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-container">
+      <div class="search-container">
+        <span class="search-icon"><i class="fas fa-search"></i></span>
+        <input type="text" placeholder="Search..." class="search-input">
+      </div>
+      <div class="top-links">
+        <a href="#" class="top-link">Program & Events Calendar</a>
+        <a href="#" class="btn-volunteer">VOLUNTEER</a>
+        <a href="donation.php" class="btn-donate">DONATE</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navbar -->
+  <div class="main-navbar">
+    <div class="container navbar-container">
+      <div class="logo">
+        <img src="matthome-01.png" alt="Logo">
+        <div class="logo-text">
+          <h1>Matthews <span>Home</span></h1>
+          <p>Group Foundation International Inc.</p>
+        </div>
+      </div>
+      
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span class="menu-icon"></span>
+      </button>
+      
+      <nav class="main-nav">
+        <ul>
+          <li class="dropdown">
+            <a href="#">
+              Homecare Services
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="the-residence.html">The Residence</a>
+              <a href="our-residential-services.html">Our Residential Services</a>
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a href="#">
+              About Us
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="#">Our Story</a>
+              <a href="#">Leadership</a>
+              <a href="#">Annual Reports</a>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#">
+              The Foundation
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="#">Ways to Give</a>
+              <a href="#">Events</a>
+              <a href="#">Sponsorships</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+<!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-wrap">
+        <div>
+          <span class="pill">Ways to Give</span>
+          <h2 class="section-title text-left" style="margin-top:12px">Your gift powers compassionate care</h2>
+          <p>Whether one-time or monthly, every contribution sustains housing, care, and programs for our residents and community.</p>
+          <div class="donate-cta" style="margin-top:18px">
+            <a href="donation.php?type=cash" class="btn btn-success">Give Cash</a>
+            <a href="donation.php?type=gcash" class="btn btn-primary">Give via GCash</a>
+            <a href="donation.php?type=maya" class="btn btn-secondary">Give via Maya</a>
+            <a href="donation.php?type=monthly" class="btn btn-accent">Become a Monthly Donor</a>
+          </div>
+          <ul class="list-check" style="margin-top:18px">
+            <li>Automatic receipts and year-end summary</li>
+            <li>Secure payments (Cash / GCash / Maya / Cards)</li>
+            <li>Designate gifts to specific programs</li>
+          </ul>
+        </div>
+        <div>
+          <img src="image/woman-hand-holding-plant-growing-from-coins-bottle.jpg" alt="Donor supporting foundation" style="width:100%; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.1)">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Giving Options -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Choose the way that fits you</h2>
+
+      <div class="grid grid-3">
+        <!-- One-time -->
+        <div class="card">
+          <h3>One‑Time Gift</h3>
+          <p>Make an immediate impact with a single contribution used where it's needed most.</p>
+          <hr class="divider">
+          <p><span class="badge badge-green">Fast & Secure</span></p>
+          <div class="payment-options">
+            <a href="donation.php?type=one_time_cash" class="btn btn-success payment-btn">Cash</a>
+            <a href="donation.php?type=one_time_gcash" class="btn btn-primary payment-btn">GCash</a>
+            <a href="donation.php?type=one_time_maya" class="btn btn-secondary payment-btn">Maya</a>
+            <a href="donation.php?type=one_time_debit" class="btn btn-warning payment-btn">Debit Card</a>
+            <a href="donation.php?type=one_time_credit" class="btn btn-accent payment-btn">Credit Card</a>
+          </div>
+        </div>
+        
+        <!-- Monthly -->
+        <div class="card">
+          <h3>Monthly Giving</h3>
+          <p>Provide steady, predictable support that helps us plan long‑term care and services.</p>
+          <hr class="divider">
+          <p><span class="badge badge-green">Most Impactful</span></p>
+          <div class="payment-options">
+            <a href="donation.php?type=monthly_cash" class="btn btn-success payment-btn">Cash</a>
+            <a href="donation.php?type=monthly_gcash" class="btn btn-primary payment-btn">GCash</a>
+            <a href="donation.php?type=monthly_maya" class="btn btn-secondary payment-btn">Maya</a>
+            <a href="donation.php?type=monthly_debit" class="btn btn-warning payment-btn">Debit Card</a>
+            <a href="donation.php?type=monthly_credit" class="btn btn-accent payment-btn">Credit Card</a>
+          </div>
+        </div>
+        
+        <!-- In-kind -->
+        <div class="card">
+          <h3>In‑Kind & Apparel</h3>
+          <p>Donate goods or purchase our reception-area apparel—proceeds go directly to programs.</p>
+          <hr class="divider">
+          <ul class="list-check">
+            <li>Hygiene & household supplies</li>
+            <li>Food staples & non-perishables</li>
+            <li>New or gently used linens</li>
+          </ul>
+          <a href="contact.html" class="btn btn-outline" style="margin-top:10px">Coordinate Drop‑off</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact strip -->
+  <section class="impact-donation">
+    <div class="container impact-container">
+      <div class="impact-left">
+        <img src="image/man-holding-coins-palm.jpg" alt="Donation jar">
+      </div>
+      <div class="impact-right">
+        <h2 style="margin-bottom:14px">Your gift at work</h2>
+        <ul class="impact-list">
+          <li><strong>Safe Shelter</strong><span>Utilities, maintenance, and resident essentials</span></li>
+          <li><strong>Care Programs</strong><span>Counseling, health checkups, community outreach</span></li>
+          <li><strong>Future Readiness</strong><span>Skills training and livelihood support</span></li>
+        </ul>
+        <div class="donate-cta" style="margin-top:10px">
+          <a href="donation.php" class="btn btn-accent">Donate Now</a>
+          <a href="reports.html" class="btn btn-outline">View Reports</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- Footer -->
+<footer class="custom-footer">
+  <div class="container footer-grid">
+    <div class="footer-logo-section">
+      <img src="matthome-011.png" alt="Matthews Home Group" class="footer-logo">
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Accessibility Information</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <hr class="footer-divider">
+  <div class="container footer-bottom-contact">
+    <div class="footer-address">
+      <p><strong>Residential &amp; Community Hospice</strong><br>
+      Matthews Home Group Foundation location Block 3 Lot 13, <br>
+     Berry Street , Phase 4, Ciudad de Esperanza</p>
+    </div>
+    <div class="footer-contact-info">
+      <div class="contact-row">
+        <div><strong>Phone:</strong> </div>
+        <div><strong>Fax:</strong></div>
+        <div><strong>Email:</strong> <a href="mailto:communications@matthews.house"></a></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-copyright">
+    <p>&copy;2025 Matthews Home Group Foundation<br>
+     Matthews Home Group Foundation location Block 3 Lot 13, Berry Street , Phase 4, Ciudad de Esperanza<br>
+    </p>
+  </div>
+</footer>
+
+  <script>
+    // mobile nav
+    const menuBtn = document.getElementById('menuBtn');
+    const mainNav = document.getElementById('mainNav');
+    menuBtn.addEventListener('click',()=>{menuBtn.classList.toggle('active');mainNav.classList.toggle('active');});
+    // dropdown on mobile
+    document.querySelectorAll('.dropdown > a').forEach(a=>{
+      a.addEventListener('click',e=>{
+        if(window.innerWidth<=768){ e.preventDefault(); a.parentElement.classList.toggle('active'); }
+      });
+    });
+    // year
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

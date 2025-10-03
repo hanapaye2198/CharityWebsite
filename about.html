@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Matthews Home Group Foundation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+       <link rel="icon" type="image/x-icon" href="logoo.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* About Hero Section */
+        .about-hero {
+            background: linear-gradient(rgba(0, 91, 130, 0.8), rgba(0, 91, 130, 0.8)), url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-1.2.1&auto=format&fit=crop&w=1400&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .about-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .about-hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Mission Vision Section */
+        .mission-vision {
+            padding: 80px 0;
+            background-color: var(--white);
+        }
+
+        .mv-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .mv-card {
+            flex: 1;
+            min-width: 300px;
+            background: var(--light);
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+        }
+
+        .mv-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .mv-card h2 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .mv-card h2 i {
+            color: var(--secondary);
+            font-size: 2rem;
+        }
+
+        .mv-card p {
+            color: var(--dark);
+            line-height: 1.8;
+        }
+
+        /* Values Section */
+        .values {
+            padding: 80px 0;
+            background: linear-gradient(135deg, var(--light) 0%, var(--light-gray) 100%);
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .value-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .value-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .value-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2rem;
+        }
+
+        .value-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .value-card p {
+            color: var(--gray);
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            padding: 80px 0;
+            background-color: var(--white);
+        }
+
+        .testimonial-container {
+            position: relative;
+            max-width: 900px;
+            margin: 50px auto 0;
+        }
+
+        .testimonial-slide {
+            background: var(--light);
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            display: none;
+        }
+
+        .testimonial-slide.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .testimonial-content {
+            font-style: italic;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--dark);
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .testimonial-content:before,
+        .testimonial-content:after {
+            content: '"';
+            font-size: 3rem;
+            color: var(--primary-light);
+            opacity: 0.3;
+            position: absolute;
+        }
+
+        .testimonial-content:before {
+            top: -20px;
+            left: -20px;
+        }
+
+        .testimonial-content:after {
+            bottom: -40px;
+            right: -20px;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .author-image {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 3px solid var(--secondary);
+        }
+
+        .author-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .author-info h4 {
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+
+        .author-info p {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        .testimonial-controls {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 30px;
+        }
+
+        .testimonial-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--light-gray);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .testimonial-dot.active {
+            background: var(--primary);
+            transform: scale(1.2);
+        }
+
+        /* Team Section */
+        .team {
+            padding: 80px 0;
+            background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary) 100%);
+            color: var(--white);
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .team-member {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: var(--radius);
+            text-align: center;
+            backdrop-filter: blur(10px);
+            transition: var(--transition);
+        }
+
+        .team-member:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .team-image {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin: 0 auto 20px;
+            border: 3px solid var(--white);
+        }
+
+        .team-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .team-member h3 {
+            margin-bottom: 10px;
+        }
+
+        .team-member p {
+            color: var(--light);
+            margin-bottom: 15px;
+        }
+
+        .team-social {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .team-social a {
+            color: var(--white);
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .team-social a:hover {
+            color: var(--accent-light);
+            transform: translateY(-3px);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 80px 0;
+            background: var(--light);
+            text-align: center;
+        }
+
+        .cta-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .cta-content h2 {
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .cta-content p {
+            margin-bottom: 30px;
+            color: var(--dark);
+        }
+
+        /* Footer */
+        .custom-footer {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            padding: 60px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo-section {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer-logo {
+            max-width: 200px;
+            margin-bottom: 20px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: var(--white);
+            transition: var(--transition);
+        }
+
+        .social-icons a:hover {
+            background-color: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .footer-links ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--light);
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-light);
+            padding-left: 5px;
+        }
+
+        .footer-divider {
+            border: none;
+            height: 1px;
+            background-color: rgba(255, 255, 255, 0.2);
+            margin: 30px 0;
+        }
+
+        .footer-bottom-contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: space-between;
+            margin-bottom: 30px;
+        }
+
+        .footer-address, .footer-contact-info {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .footer-address strong, .footer-contact-info strong {
+            color: var(--accent-light);
+        }
+
+        .footer-contact-info a {
+            color: var(--white);
+        }
+
+        .footer-copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .about-hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .top-bar-container {
+                justify-content: center;
+            }
+            
+            .search-container {
+                order: 2;
+                width: 100%;
+                justify-content: center;
+                margin-top: 10px;
+            }
+            
+            .search-input {
+                width: 100%;
+                max-width: 300px;
+            }
+            
+            .search-input:focus {
+                width: 100%;
+                max-width: 300px;
+            }
+            
+            .navbar-container {
+                padding: 10px 15px;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .main-nav {
+                position: fixed;
+                top: 130px;
+                left: 0;
+                width: 100%;
+                height: calc(100vh - 130px);
+                background-color: var(--white);
+                transform: translateX(100%);
+                transition: transform 0.3s ease;
+                overflow-y: auto;
+                padding: 20px;
+                box-shadow: var(--shadow-lg);
+            }
+            
+            .main-nav.active {
+                transform: translateX(0);
+            }
+            
+            .main-nav ul {
+                flex-direction: column;
+                gap: 5px;
+            }
+            
+            .main-nav > ul > li > a {
+                padding: 15px;
+                border-radius: var(--radius);
+                background-color: var(--light);
+                justify-content: space-between;
+            }
+            
+            .dropdown-content {
+                position: static;
+                box-shadow: none;
+                opacity: 1;
+                visibility: visible;
+                transform: none;
+                padding: 0;
+                margin-top: 10px;
+                margin-left: 15px;
+                display: none;
+            }
+            
+            .dropdown.active .dropdown-content {
+                display: block;
+            }
+            
+            .dropdown-icon {
+                transform: rotate(-90deg);
+            }
+            
+            .dropdown.active .dropdown-icon {
+                transform: rotate(0deg);
+            }
+            
+            .section {
+                padding: 60px 0;
+            }
+            
+            .about-hero {
+                padding: 80px 0;
+            }
+            
+            .about-hero h1 {
+                font-size: 2rem;
+            }
+            
+            .mv-container {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .about-hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .btn {
+                padding: 10px 20px;
+                font-size: 14px;
+            }
+            
+            .testimonial-author {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+<!-- Combined Top Bar + Main Navbar -->
+<header>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-container">
+      <div class="search-container">
+        <span class="search-icon"><i class="fas fa-search"></i></span>
+        <input type="text" placeholder="Search..." class="search-input">
+      </div>
+      <div class="top-links">
+        <a href="#" class="top-link">Program & Events Calendar</a>
+        <a href="#" class="btn-volunteer">VOLUNTEER</a>
+        <a href="donation.php" class="btn-donate">DONATE</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navbar -->
+  <div class="main-navbar">
+    <div class="container navbar-container">
+      <div class="logo">
+        <img src="matthome-01.png" alt="Logo">
+        <div class="logo-text">
+          <h1>Matthews <span>Home</span></h1>
+          <p>Group Foundation International Inc.</p>
+        </div>
+      </div>
+      
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span class="menu-icon"></span>
+      </button>
+      
+      <nav class="main-nav">
+        <ul>
+          <li class="dropdown">
+            <a href="#">
+              Homecare Services
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="the-residence.html">The Residence</a>
+              <a href="our-residential-services.html">Our Residential Services</a>
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a href="#">
+              About Us
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="#">Our Story</a>
+              <a href="#">Leadership</a>
+              <a href="#">Annual Reports</a>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#">
+              The Foundation
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+             <a href="way-to-give.html">Ways to Give</a>
+              <a href="event.html">Events</a>
+              <a href="sponsor.html">Sponsorships</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+
+<!-- About Hero Section -->
+<section class="about-hero">
+  <div class="container">
+    <h1>About Matthews Home Group Foundation</h1>
+    <p>Committed to providing compassionate care and support for those with learning difficulties and their families</p>
+  </div>
+</section>
+
+<!-- Mission Vision Section -->
+<section class="mission-vision">
+  <div class="container">
+    <h2 class="section-title">Our Mission & Vision</h2>
+    <div class="mv-container">
+      <div class="mv-card">
+        <h2><i class="fas fa-bullseye"></i> Our Mission</h2>
+        <p>To offer caring and compassionate, home, home service and community care for those who have living and learning difficulties. At Matthews Home Group we support not only our clients, but also their families, and friends through our residential and outreach programs.</p>
+      </div>
+      <div class="mv-card">
+        <h2><i class="fas fa-eye"></i> Our Vision</h2>
+        <p>Inspired by the strength of those we serve, we strive to be the place of choice for living fully under unique circumstances.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Values Section -->
+<section class="values">
+  <div class="container">
+    <h2 class="section-title">Our Values</h2>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="value-icon">
+          <i class="fas fa-heart"></i>
+        </div>
+        <h3>Compassion</h3>
+        <p>We approach every individual with empathy, kindness, and understanding, recognizing the unique challenges they face.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">
+          <i class="fas fa-door-open"></i>
+        </div>
+        <h3>Access</h3>
+        <p>We ensure our services are available to all who need them, removing barriers to care and support.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">
+          <i class="fas fa-handshake"></i>
+        </div>
+        <h3>Respect</h3>
+        <p>We honor the dignity and worth of every person, valuing their individuality and right to self-determination.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">
+          <i class="fas fa-hands-helping"></i>
+        </div>
+        <h3>Empathy</h3>
+        <p>We strive to understand and share the feelings of others, creating meaningful connections that foster healing and growth.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials">
+  <div class="container">
+    <h2 class="section-title">What People Say About Us</h2>
+    <div class="testimonial-container">
+      <div class="testimonial-slide active">
+        <p class="testimonial-content">Matthews Home Group Foundation has been a blessing for our family. Their compassionate care and support have made a significant difference in our son's life. The staff goes above and beyond to create a nurturing environment where he can thrive.</p>
+        <div class="testimonial-author">
+          <div class="author-image">
+            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Maria Santos">
+          </div>
+          <div class="author-info">
+            <h4>Maria Santos</h4>
+            <p>Parent of a resident</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-slide">
+        <p class="testimonial-content">As a volunteer at Matthews Home, I've witnessed firsthand the incredible dedication of the team. They create a family atmosphere where everyone feels valued and supported. The impact they have on the community is truly inspiring.</p>
+        <div class="testimonial-author">
+          <div class="author-image">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John Dela Cruz">
+          </div>
+          <div class="author-info">
+            <h4>John Dela Cruz</h4>
+            <p>Volunteer</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-slide">
+        <p class="testimonial-content">The professional approach combined with genuine care makes Matthews Home stand out. Their programs are well-structured and tailored to individual needs. I highly recommend their services to families seeking support.</p>
+        <div class="testimonial-author">
+          <div class="author-image">
+            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Dr. Sofia Reyes">
+          </div>
+          <div class="author-info">
+            <h4>Dr. Sofia Reyes</h4>
+            <p>Clinical Psychologist</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-controls">
+        <div class="testimonial-dot active" data-slide="0"></div>
+        <div class="testimonial-dot" data-slide="1"></div>
+        <div class="testimonial-dot" data-slide="2"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team Section -->
+<section class="team">
+  <div class="container">
+    <h2 class="section-title">Our Leadership Team</h2>
+    <div class="team-grid">
+      <div class="team-member">
+        <div class="team-image">
+          <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Michael Matthews">
+        </div>
+        <h3>Michael Matthews</h3>
+        <p>Founder & Executive Director</p>
+        <div class="team-social">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="team-member">
+        <div class="team-image">
+          <img src="https://randomuser.me/api/portraits/women/33.jpg" alt="Sarah Johnson">
+        </div>
+        <h3>Sarah Johnson</h3>
+        <p>Director of Care Services</p>
+        <div class="team-social">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="team-member">
+        <div class="team-image">
+          <img src="https://randomuser.me/api/portraits/men/55.jpg" alt="David Chen">
+        </div>
+        <h3>David Chen</h3>
+        <p>Financial Director</p>
+        <div class="team-social">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="team-member">
+        <div class="team-image">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Amara Rodriguez">
+        </div>
+        <h3>Amara Rodriguez</h3>
+        <p>Community Outreach Coordinator</p>
+        <div class="team-social">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-content">
+      <h2>Join Us in Making a Difference</h2>
+      <p>Whether through volunteering, donating, or spreading awareness, your support helps us continue our mission of providing compassionate care to those with learning difficulties.</p>
+      <a href="#" class="btn btn-primary">Get Involved</a>
+      <a href="donation.php" class="btn btn-secondary">Make a Donation</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="custom-footer">
+  <div class="container footer-grid">
+    <div class="footer-logo-section">
+      <img src="matthome-011.png" alt="Matthews Home Group" class="footer-logo">
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Accessibility Information</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <hr class="footer-divider">
+  <div class="container footer-bottom-contact">
+    <div class="footer-address">
+      <p><strong>Residential &amp; Community Hospice</strong><br>
+      Matthews Home Group Foundation location Block 3 Lot 13, <br>
+     Berry Street , Phase 4, Ciudad de Esperanza</p>
+    </div>
+    <div class="footer-contact-info">
+      <div class="contact-row">
+        <div><strong>Phone:</strong> </div>
+        <div><strong>Fax:</strong></div>
+        <div><strong>Email:</strong> <a href="mailto:communications@matthews.house"></a></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-copyright">
+    <p>&copy;2025 Matthews Home Group Foundation<br>
+     Matthews Home Group Foundation location Block 3 Lot 13, Berry Street , Phase 4, Ciudad de Esperanza<br>
+    </p>
+  </div>
+</footer>
+
+<script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const nav = document.querySelector('.main-nav');
+    
+    mobileMenuBtn.addEventListener('click', () => {
+        mobileMenuBtn.classList.toggle('active');
+        nav.classList.toggle('active');
+    });
+    
+    // Dropdown menu for mobile
+    document.querySelectorAll('.dropdown > a').forEach(link => {
+        link.addEventListener('click', function(e) {
+            if (window.innerWidth < 768) {
+                e.preventDefault();
+                this.parentElement.classList.toggle('active');
+            }
+        });
+    });
+
+    // Testimonial Slider
+    const testimonialSlides = document.querySelectorAll('.testimonial-slide');
+    const testimonialDots = document.querySelectorAll('.testimonial-dot');
+    let currentTestimonial = 0;
+    
+    function showTestimonial(index) {
+        testimonialSlides.forEach(slide => slide.classList.remove('active'));
+        testimonialDots.forEach(dot => dot.classList.remove('active'));
+        
+        testimonialSlides[index].classList.add('active');
+        testimonialDots[index].classList.add('active');
+        currentTestimonial = index;
+    }
+    
+    testimonialDots.forEach(dot => {
+        dot.addEventListener('click', function() {
+            showTestimonial(parseInt(this.getAttribute('data-slide')));
+        });
+    });
+    
+    // Auto-rotate testimonials
+    setInterval(() => {
+        currentTestimonial = (currentTestimonial + 1) % testimonialSlides.length;
+        showTestimonial(currentTestimonial);
+    }, 5000);
+</script>
+</body>
+</html>

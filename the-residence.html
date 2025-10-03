@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matthews Home Group Foundation</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="icon" type="image/x-icon" href="logoo.ico">
+<!-- Font Awesome CDN for brand icons (fab) -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+  /* ========= Utilities ========= */
+.container,.pontainer{width:min(1120px,92%);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.9rem 1.25rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:var(--transition);box-shadow:var(--shadow-sm)}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn-care{background:var(--card);color:var(--primary);border-color:transparent}
+.btn-care:hover{background:var(--primary);color:#fff}
+.btn-yellow{background:var(--accent);color:#111827}
+.btn-yellow:hover{filter:brightness(.95)}
+
+/* ========= Our Team ========= */
+.our-team{
+  position:relative;
+  padding:80px 0;
+  background:
+    radial-gradient(1200px 500px at 85% 10%, rgba(15,110,140,.06), transparent 60%),
+    linear-gradient(180deg, #f9fbff 0%, #f3f7fb 100%);
+  overflow:hidden;
+}
+.our-team::before{
+  content:"";
+  position:absolute;inset:-20% -10% auto auto;
+  width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%, rgba(15,110,140,.18), transparent 60%);
+  filter:blur(30px);
+  transform:rotate(15deg);
+  pointer-events:none;
+}
+.our-team h1{
+  font-size:clamp(1.8rem,2.2vw,2.4rem);
+  letter-spacing:.3px;
+  color:var(--primary-600);
+  margin:0 0 .8rem;
+}
+.our-team p{
+  color:var(--muted);
+  max-width:75ch;
+  margin:.35rem 0;
+}
+
+/* Hero image with glass CTA */
+.team-image{
+  position:relative;margin-top:28px;border-radius:var(--radius-lg);
+  overflow:hidden;box-shadow:var(--shadow-md)
+}
+.team-image img{
+  width:100%;height:520px;object-fit:cover;display:block;
+  filter:saturate(1.05) contrast(1.02)
+}
+.team-image::after{
+  content:"";
+  position:absolute;inset:0;
+  background:linear-gradient(to top, rgba(17,24,39,.55) 0%, rgba(17,24,39,.05) 70%);
+}
+.team-signature{
+  position:absolute;inset:auto 20px 20px auto;
+  backdrop-filter:blur(var(--blur));
+  background:rgba(255,255,255,.35);
+  border:1px solid rgba(255,255,255,.5);
+  padding:10px;border-radius:999px;
+  box-shadow:var(--shadow-sm)
+}
+
+/* ========= Programs & Admissions ========= */
+.programs-admissions{
+  padding:64px 0 80px;
+  background:
+    radial-gradient(800px 380px at 10% 10%, rgba(246,177,10,.12), transparent 60%),
+    linear-gradient(180deg,#ffffff 0%, #f9fbff 100%);
+}
+.pontainer{
+  display:grid;gap:24px;
+  grid-template-columns:1fr;
+}
+@media (min-width: 900px){
+  .pontainer{grid-template-columns:1fr 1fr}
+}
+
+.programs-box,.admissions-box{
+  position:relative;
+  background:rgba(255,255,255,.85);
+  border:1px solid rgba(15,110,140,.10);
+  border-radius:var(--radius);
+  padding:28px 26px;
+  box-shadow:var(--shadow-sm);
+  transition:var(--transition);
+  overflow:hidden;
+}
+.programs-box::before,.admissions-box::before{
+  content:"";
+  position:absolute;inset:auto -20% -35% auto;
+  width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%, rgba(15,110,140,.12), transparent 60%);
+  transform:rotate(-12deg)
+}
+.programs-box:hover,.admissions-box:hover{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow-md)
+}
+.programs-admissions h2{
+  margin:0 0 .6rem;font-size:clamp(1.2rem,1.6vw,1.4rem);color:var(--ink)
+}
+.programs-admissions p{color:var(--muted);margin:0 0 1.1rem}
+.cta-button{
+  display:inline-block;font-weight:700;text-decoration:none;
+  padding:.8rem 1.1rem;border-radius:999px;
+  background:linear-gradient(90deg, var(--primary) 0%, var(--primary-600) 100%);
+  color:#fff;border:0;box-shadow:var(--shadow-sm);
+  transition:var(--transition)
+}
+.cta-button:hover{transform:translateY(-2px);filter:saturate(1.05)}
+
+/* ========= Journey CTA ========= */
+.journey-cta{
+  position:relative;
+  padding:74px 0 90px;
+  background:
+    linear-gradient(180deg, #0f6e8c 0%, #0b546a 100%);
+  color:#fff; text-align:center;
+  overflow:hidden;
+}
+.journey-cta::before{
+  content:"";
+  position:absolute; inset:-15% -10% auto -10%;
+  background:radial-gradient(1000px 400px at 50% 0%, rgba(255,255,255,.18), transparent 60%);
+  pointer-events:none;
+}
+.journey-cta h2{
+  margin:0 0 1.2rem;
+  font-weight:800;letter-spacing:.4px;
+  font-size:clamp(1.6rem,2.2vw,2.2rem)
+}
+.journey-cta .cta-buttons{
+  display:flex;flex-wrap:wrap;gap:14px;justify-content:center
+}
+.journey-cta .btn-yellow{
+  background:#fff;color:#0b546a;border:2px solid transparent
+}
+.journey-cta .btn-yellow:hover{
+  background:transparent;color:#fff;border-color:#fff
+}
+
+/* ========= Motion Safety ========= */
+@media (prefers-reduced-motion: reduce){
+  .btn, .programs-box, .admissions-box, .cta-button{transition:none}
+  .btn:hover, .cta-button:hover, .programs-box:hover, .admissions-box:hover{transform:none}
+}
+
+/* ========= Small Tweaks ========= */
+.our-team .container > p + p{margin-top:.2rem}
+.team-signature .btn-care{backdrop-filter:none}
+.support-care .care-card .icon img {
+  width: 100%;        /* make image take full width of container */
+  max-width: 200px;   /* optional: control maximum size */
+  height: auto;       /* keep image aspect ratio */
+  display: block;
+  margin: 0 auto 15px; /* center the image and add spacing */
+  border-radius: 8px; /* optional: rounded corners */
+  object-fit: cover;  /* makes image fill nicely */
+}
+@media (min-width: 768px) {
+  .support-care .care-card .icon img {
+    max-width: 250px;
+  }
+}
+</style>
+</head>
+<body>
+<!-- Combined Top Bar + Main Navbar -->
+<header>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-container">
+      <div class="search-container">
+        <span class="search-icon"><i class="fas fa-search"></i></span>
+        <input type="text" placeholder="Search..." class="search-input">
+      </div>
+      <div class="top-links">
+        <a href="#" class="top-link">Program & Events Calendar</a>
+        <a href="#" class="btn-volunteer">VOLUNTEER</a>
+        <a href="donation.php" class="btn-donate">DONATE</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navbar -->
+  <div class="main-navbar">
+    <div class="container navbar-container">
+      <div class="logo">
+        <img src="matthome-01.png" alt="Logo">
+        <div class="logo-text">
+          <h1>Matthews <span>Home</span></h1>
+          <p>Group Foundation International Inc.</p>
+        </div>
+      </div>
+      
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span class="menu-icon"></span>
+      </button>
+      
+      <nav class="main-nav">
+        <ul>
+          <li class="dropdown">
+            <a href="#">
+              Homecare Services
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="the-residence.html">The Residence</a>
+              <a href="our-residential-services.html">Our Residential Services</a>
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a href="#">
+              About Us
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="#">Our Story</a>
+              <a href="#">Leadership</a>
+              <a href="#">Annual Reports</a>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#">
+              The Foundation
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="#">Ways to Give</a>
+              <a href="#">Events</a>
+              <a href="#">Sponsorships</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="foundation-section">
+      <div class="foundation-text">
+        <h2>The Residence</h2>
+       <p>Our offers a warm home-like environment where residents and their families can feel safe, comforted and relaxed. Guests have often remarked that the residence feels like their “home away from home.” One of the most important aspects of residence is for families to be able to constantly checked their beloved. Our residence is designed to ensure that residents, their families, and friends can share valuable time together.</p>
+      </div>
+      <div class="foundation-image">
+        <img src="image/happy-indonesian-kids-playing-badminton.jpg" alt="Matthews Home Group Foundation Image">
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Support Compassionate Care Section -->
+<section class="support-care">
+  <div class="container">
+    <h2 class="section-title">OUR RESIDENTAL SERVICES</h2>
+    <div class="care-grid">
+
+      <div class="care-card">
+        <div class="icon">
+          <img src="image/11.jpg" alt="Donate Icon" >
+        </div>
+        <h3>End of Life Care</h3>
+        <p>We provide patients who are at the end of life with homecare, including pain and symptom management, emotional, psychological, and spiritual care. View our residence page to learn more about our amenities.</p>
+        <a href="#" class="btn btn-care">THE RESIDENCE</a>
+      </div>
+
+      <div class="care-card">
+        <div class="icon">
+          <img src="image/22.jpg" alt="Memory Icon">
+        </div>
+        <h3>Pain & Symptom Management</h3>
+        <p>Patients with palliative illnesses are admitted to our residence if they are having challenges with symptom management at home. Our clinical staff will work with them to provide solutions and strategies to their symptom issues so they can be as comfortable as possible when they return home.</p>
+        <a href="#" class="btn btn-care">ADMISSION & REFERRALS</a>
+      </div>
+
+      <div class="care-card">
+        <div class="icon">
+          <img src="image/333.jpg" >
+        </div>
+        <h3>Caregiver Relief</h3>
+        <p>Allows caregivers of palliative clients to take a week for themselves to rest and relieve burnout while knowing their loved one is being well cared for at our residence.</p>
+        <a href="#" class="btn btn-care">CAREGIVER SUPPORT</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- Our Team Section -->
+<section class="our-team" id="team">
+    <div class="container">
+        <h1>Our Team</h1>
+       <p>Our dedicated care team provides more than medical support—they create a warm, home-like environment where residents and families feel safe, comforted, and valued. Composed of physicians, nurses, personal support workers, social workers, and counsellors, the team works together to design individualized care plans guided by compassion and respect. Beyond professional expertise, they bring understanding hearts that make the residence feel like a true “home away from home,” where families can share meaningful time together with peace of mind.</p>
+        <div class="team-image">
+            <img src="image/team matthew.png" alt="Matthew's House Care Team">
+            <div class="team-signature">
+              <button class="btn btn-care" style="color: white;">MEET OUR TEAM</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Programs & Admissions Section -->
+<section class="programs-admissions">
+    <div class="pontainer">
+        <div class="programs-box">
+            <h2>Did you know that we offer programs that can help you live life fully while navigating your illness?</h2>
+            <p>Whether you are looking for access to community resources, grief support or workshops and education sessions, all of our programs are facilitated by our professional staff and trained volunteers.</p>
+            <a href="#" class="cta-button">LEARN MORE</a>
+        </div>
+        
+        <div class="admissions-box">
+            <h2>Interested in referring a client to our facility?</h2>
+            <p>Our Intake and Assessment team are here to assist you.</p>
+            <a href="#" class="cta-button">ADMISSIONS & REFERRALS</a>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Journey CTA Section -->
+<section class="journey-cta">
+  <div class="container">
+    <h2>Let's walk the journey together.</h2>
+    <div class="cta-buttons">
+      <a href="#contact" class="btn btn-yellow">Contact Us</a>
+      <a href="#donate" class="btn btn-yellow">Donate Today</a>
+      <a href="#volunteer" class="btn btn-yellow">Get Involved</a>
+    </div>
+  </div>
+</section>
+<!-- Footer -->
+<footer class="custom-footer">
+  <div class="container footer-grid">
+    <div class="footer-logo-section">
+      <img src="matthome-011.png" alt="Matthews Home Group" class="footer-logo">
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Accessibility Information</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <hr class="footer-divider">
+  <div class="container footer-bottom-contact row-layout">
+    <div class="footer-address">
+      <p><strong>Residential &amp; Community Hospice</strong><br>
+      Matthews Home Group Foundation location Block 3 Lot 13, <br>
+     Berry Street , Phase 4, Ciudad de Esperanza</p>
+    </div>
+    <div class="footer-contact-info">
+      <div class="contact-row">
+        <div><strong>Phone:</strong> </div>
+        <div><strong>Fax:</strong></div>
+        <div><strong>Email:</strong> <a href="mailto:communications@matthews.house"></a></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-copyright">
+    <p>&copy;2025 Matthews Home Group Foundation<br>
+     Matthews Home Group Foundation location Block 3 Lot 13, Berry Street , Phase 4, Ciudad de Esperanza<br>
+    </p>
+  </div>
+</footer>
+<script>
+//read more
+ document.getElementById("toggleReadMore").addEventListener("click", function(e) {
+        e.preventDefault();
+        var moreContent = document.getElementById("moreContent");
+        if (moreContent.style.display === "none") {
+            moreContent.style.display = "block";
+            this.textContent = "Read Less";
+        } else {
+            moreContent.style.display = "none";
+            this.textContent = "Read More";
+        }
+    });
+
+
+  const heroSlides = document.querySelector('.hero .carousel-slide');
+  const heroIndicators = document.querySelectorAll('.hero .indicator');
+
+  heroIndicators.forEach((btn, index) => {
+    btn.addEventListener('click', () => {
+      heroSlides.style.transform = `translateX(-${index * 100}%)`;
+      heroIndicators.forEach(ind => ind.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+</script>
+
+<style>
+  .hero .carousel-indicators .active {
+    background-color: #00BCD4 !important;
+  }
+</style>
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const nav = document.querySelector('nav');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            nav.classList.toggle('active');
+        });
+        
+        // Smooth Scrolling for Navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                nav.classList.remove('active');
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Testimonial Slider
+        const testimonials = document.querySelectorAll('.testimonial');
+        const dots = document.querySelectorAll('.slider-dot');
+        let currentTestimonial = 0;
+        
+        function showTestimonial(index) {
+            testimonials.forEach(testimonial => testimonial.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            testimonials[index].classList.add('active');
+            dots[index].classList.add('active');
+            currentTestimonial = index;
+        }
+        
+        dots.forEach(dot => {
+            dot.addEventListener('click', function() {
+                showTestimonial(parseInt(this.getAttribute('data-index')));
+            });
+        });
+        
+        // Auto-rotate testimonials
+        setInterval(() => {
+            currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+            showTestimonial(currentTestimonial);
+        }, 5000);
+        
+        // Form Submission
+        const contactForm = document.querySelector('.contact-form form');
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message. We will get back to you soon!');
+            this.reset();
+        });
+        
+        // Newsletter Form
+        const newsletterForm = document.querySelector('.footer-column form');
+        newsletterForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for subscribing to our newsletter!');
+            this.reset();
+        });
+    </script>
+    <script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const carouselItems = document.querySelectorAll('.carousel-item');
+    const indicators = document.querySelectorAll('.indicator');
+    const prevBtn = document.querySelector('.prev');
+    const nextBtn = document.querySelector('.next');
+    let currentIndex = 0;
+    let interval;
+    
+    // Initialize carousel
+    function initCarousel() {
+      updateCarousel();
+      startAutoSlide();
+      
+      // Pause on hover
+      const carousel = document.querySelector('.carousel-container');
+      carousel.addEventListener('mouseenter', pauseAutoSlide);
+      carousel.addEventListener('mouseleave', startAutoSlide);
+    }
+    
+    // Update carousel display
+    function updateCarousel() {
+      carouselItems.forEach((item, index) => {
+        item.classList.toggle('active', index === currentIndex);
+      });
+      
+      indicators.forEach((indicator, index) => {
+        indicator.classList.toggle('active', index === currentIndex);
+      });
+    }
+    
+    // Go to specific slide
+    function goToSlide(index) {
+      currentIndex = index;
+      updateCarousel();
+    }
+    
+    // Go to next slide
+    function nextSlide() {
+      currentIndex = (currentIndex + 1) % carouselItems.length;
+      updateCarousel();
+    }
+    
+    // Go to previous slide
+    function prevSlide() {
+      currentIndex = (currentIndex - 1 + carouselItems.length) % carouselItems.length;
+      updateCarousel();
+    }
+    
+    // Auto slide
+    function startAutoSlide() {
+      clearInterval(interval);
+      interval = setInterval(nextSlide, 5000);
+    }
+    
+    function pauseAutoSlide() {
+      clearInterval(interval);
+    }
+    
+    // Event listeners
+    nextBtn.addEventListener('click', () => {
+      nextSlide();
+      pauseAutoSlide();
+      startAutoSlide();
+    });
+    
+    prevBtn.addEventListener('click', () => {
+      prevSlide();
+      pauseAutoSlide();
+      startAutoSlide();
+    });
+    
+    indicators.forEach((indicator, index) => {
+      indicator.addEventListener('click', () => {
+        goToSlide(index);
+        pauseAutoSlide();
+        startAutoSlide();
+      });
+    });
+    
+    // Initialize
+    initCarousel();
+  });
+</script>
+</body>
+</html>
