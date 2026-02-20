@@ -3,11 +3,28 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Explore our residential services at Matthews Home Group Foundation. Providing safe, nurturing homes and comprehensive care for children in need.">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://matthewshomefoundation.org/our-residential-services.html">
+  <meta property="og:title" content="Our Residential Services • Matthews Home Group Foundation">
+  <meta property="og:description" content="Explore our residential services at Matthews Home Group Foundation. Providing safe, nurturing homes and comprehensive care for children in need.">
+  <meta property="og:image" content="https://matthewshomefoundation.org/image/logoo.png">
+  <meta property="og:site_name" content="Matthews Home Group Foundation">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://matthewshomefoundation.org/our-residential-services.html">
+  <meta property="twitter:title" content="Our Residential Services • Matthews Home Group Foundation">
+  <meta property="twitter:description" content="Explore our residential services at Matthews Home Group Foundation. Providing safe, nurturing homes and comprehensive care for children in need.">
+  <meta property="twitter:image" content="https://matthewshomefoundation.org/image/logoo.png">
+  
   <title>Our Residential Services • Matthews Home Group Foundation</title>
 
   <!-- Your main stylesheet with the provided theme -->
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/x-icon" href="logoo.ico">
+  <link rel="icon" type="image/x-icon" href="image/logoo.ico">
 
   <!-- Optional fonts to match look & weight -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -95,9 +112,7 @@
   </style>
 </head>
 <body>
-
-  <!-- Header (reuses your theme components) -->
-  <header>
+<header>
   <!-- Top Bar -->
   <div class="top-bar">
     <div class="container top-bar-container">
@@ -108,7 +123,7 @@
       <div class="top-links">
         <a href="#" class="top-link">Program & Events Calendar</a>
         <a href="#" class="btn-volunteer">VOLUNTEER</a>
-        <a href="donation.php" class="btn-donate">DONATE</a>
+        <a href="donation" class="btn-donate">DONATE</a>
       </div>
     </div>
   </div>
@@ -117,10 +132,10 @@
   <div class="main-navbar">
     <div class="container navbar-container">
       <div class="logo">
-        <img src="matthome-01.png" alt="Logo">
+        <a href="index"> <img src="image/matthome-01.png" alt="Logo">
         <div class="logo-text">
           <h1>Matthews <span>Home</span></h1>
-          <p>Group Foundation International Inc.</p>
+          <p>Group Foundation International Inc.</p></a>
         </div>
       </div>
       
@@ -131,29 +146,28 @@
       <nav class="main-nav">
         <ul>
           <li class="dropdown">
-            <a href="#">
+            <a href="index">
               Homecare Services
               <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
                 <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
               </svg>
             </a>
             <div class="dropdown-content">
-              <a href="the-residence.html">The Residence</a>
-              <a href="our-residential-services.html">Our Residential Services</a>
+              <a href="the-residence">The Residence</a>
+              <a href="our-residential-services">Our Residential Services</a>
             </div>
           </li>
 
           <li class="dropdown">
-            <a href="#">
+            <a href="about">
               About Us
               <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
                 <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
               </svg>
             </a>
             <div class="dropdown-content">
-              <a href="#">Our Story</a>
-              <a href="#">Leadership</a>
-              <a href="#">Annual Reports</a>
+              <a href="our-story">Our Story</a>
+              <a href="leadership">Leadership</a>
             </div>
           </li>
           <li class="dropdown">
@@ -164,9 +178,9 @@
               </svg>
             </a>
             <div class="dropdown-content">
-              <a href="way-to-give.html">Ways to Give</a>
-              <a href="event.html">Events</a>
-              <a href="sponsor.html">Sponsorships</a>
+              <a href="way-to-give">Ways to Give</a>
+              <a href="event">Events</a>
+              <a href="sponsor">Sponsorships</a>
             </div>
           </li>
         </ul>
@@ -201,7 +215,7 @@
         <!-- Card 1 -->
         <article class="service-card">
           <div class="service-thumb">
-            <img src="images/service-endoflife.jpg" alt="Welcome sign at Matthews House">
+            <img src="image/full-shot-mother-girl-walking-nature.jpg" alt="Welcome sign at Matthews House">
           </div>
           <div class="service-body">
             <h3>End of Life Care</h3>
@@ -215,7 +229,7 @@
         <!-- Card 2 -->
         <article class="service-card">
           <div class="service-thumb">
-            <img src="images/service-pain.jpg" alt="Comfortable room at the residence">
+            <img src="image/home-who-we-are-img-2.jpg" alt="Comfortable room at the residence">
           </div>
           <div class="service-body">
             <h3>Pain &amp; Symptom Management</h3>
@@ -229,7 +243,7 @@
         <!-- Card 3 -->
         <article class="service-card">
           <div class="service-thumb">
-            <img src="images/service-caregiver.jpg" alt="Caregiver holding hands">
+            <img src="image/social worker.jpg" alt="Caregiver holding hands">
           </div>
           <div class="service-body">
             <h3>Caregiver Relief</h3>
@@ -253,7 +267,7 @@
 
         <div class="team-photo">
           <!-- Replace with your actual team image -->
-          <img src="images/team-banner.jpg" alt="Team members holding informational signs">
+          <img src="image/team matthew.png" alt="Team members holding informational signs">
         </div>
 
         <div class="center">
@@ -296,7 +310,7 @@
   <footer class="custom-footer">
     <div class="container footer-grid">
       <div class="footer-logo-section">
-        <img src="matthome-011.png" alt="Matthews Home Group" class="footer-logo">
+        <img src="image/matthome-011.png" alt="Matthews Home Group" class="footer-logo">
         <div class="social-icons">
           <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
           <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>

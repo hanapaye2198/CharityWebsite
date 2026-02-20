@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet the leadership team and organizational structure of Matthews Home Group Foundation. Learn about our dedicated board members and staff.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://matthewshomefoundation.org/leadership.html">
+    <meta property="og:title" content="Organizational Structure - Matthews Home Group Foundation">
+    <meta property="og:description" content="Meet the leadership team and organizational structure of Matthews Home Group Foundation. Learn about our dedicated board members and staff.">
+    <meta property="og:image" content="https://matthewshomefoundation.org/image/logoo.png">
+    <meta property="og:site_name" content="Matthews Home Group Foundation">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://matthewshomefoundation.org/leadership.html">
+    <meta property="twitter:title" content="Organizational Structure - Matthews Home Group Foundation">
+    <meta property="twitter:description" content="Meet the leadership team and organizational structure of Matthews Home Group Foundation. Learn about our dedicated board members and staff.">
+    <meta property="twitter:image" content="https://matthewshomefoundation.org/image/logoo.png">
+    
+    <title>Organizational Structure - Matthews Home Group Foundation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo i {
+            font-size: 2rem;
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            padding: 5px 10px;
+            border-radius: 4px;
+        }
+
+        nav a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Page Hero */
+        .page-hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') no-repeat center center/cover;
+            color: white;
+            padding: 6rem 0;
+            text-align: center;
+        }
+
+        .page-hero h2 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .page-hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Organizational Structure */
+        .structure-section {
+            padding: 5rem 0;
+            background-color: var(--light);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary);
+        }
+
+        .org-chart {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+
+        .org-level {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            width: 100%;
+            position: relative;
+        }
+
+        .org-level.ceo {
+            margin-bottom: 4rem;
+        }
+
+        .org-level.directors {
+            margin-bottom: 4rem;
+        }
+
+        .org-level.department-heads {
+            margin-bottom: 4rem;
+        }
+
+        .org-level.care-team {
+            margin-bottom: 4rem;
+        }
+
+        .org-node {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            min-width: 200px;
+            position: relative;
+            transition: var(--transition);
+            z-index: 2;
+        }
+
+        .org-node:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .org-node.ceo-node {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+        }
+
+        .org-node.ceo-node .node-position {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .org-node.director-node {
+            background: linear-gradient(135deg, var(--secondary) 0%, #ffa766 100%);
+            color: white;
+        }
+
+        .org-node.director-node .node-position {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .node-name {
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .node-position {
+            color: var(--secondary);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .org-node.ceo-node .node-position,
+        .org-node.director-node .node-position {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+.section-title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-title h2 {
+  font-size: 2.5rem;
+  color: #143e73;
+  margin-bottom: 1rem;
+  position: relative;
+  display: inline-block;
+}
+
+.org {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  text-align: center;
+}
+
+.org ul {
+  padding-top: 20px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.org li {
+  list-style-type: none;
+  text-align: center;
+  position: relative;
+  padding: 20px 10px 0 10px;
+}
+
+/* Connectors */
+.org li::before, .org li::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  border-top: 2px solid #333;
+  width: 50%;
+  height: 20px;
+}
+
+.org li::before {
+  left: 0;
+  border-right: 2px solid #333;
+}
+
+.org li::after {
+  right: 0;
+  border-left: 2px solid #333;
+}
+
+.org li:only-child::after, 
+.org li:only-child::before {
+  display: none;
+}
+
+.org li:only-child { 
+  padding-top: 0; 
+}
+
+.org li:first-child::before, 
+.org li:last-child::after {
+  border: none;
+}
+
+.org li:last-child::before {
+  border-right: 2px solid #333;
+  border-radius: 0 5px 0 0;
+}
+
+.org li:first-child::after {
+  border-left: 2px solid #333;
+  border-radius: 5px 0 0 0;
+}
+
+/* Node Style */
+.org-node {
+  background-color: #173f73;
+  color: #fff;
+  border-radius: 40px;
+  display: inline-block;
+  padding: 12px 25px;
+  font-weight: 600;
+  min-width: 220px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.org-node small {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: #dfe7f3;
+}
+
+.org li ul::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  border-left: 2px solid #333;
+  height: 20px;
+}
+
+        /* Connectors */
+        .connector {
+            position: absolute;
+            background-color: var(--gray);
+            opacity: 0.3;
+            z-index: 1;
+        }
+
+        .connector.vertical {
+            width: 2px;
+            height: 40px;
+            bottom: -40px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .connector.horizontal {
+            height: 2px;
+            width: 100px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            color: var(--secondary);
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-column a {
+            color: var(--light-gray);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-column a:hover {
+            color: white;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--secondary);
+            transform: translateY(-5px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--gray);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .header-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            nav ul {
+                gap: 1rem;
+            }
+            
+            .org-level {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .page-hero h2 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+  <!-- Combined Top Bar + Main Navbar -->
+<!-- Combined Top Bar + Main Navbar -->
+<header>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-container">
+      <div class="search-container">
+        <span class="search-icon"><i class="fas fa-search"></i></span>
+        <input type="text" placeholder="Search..." class="search-input">
+      </div>
+      <div class="top-links">
+        <a href="#" class="top-link">Program & Events Calendar</a>
+        <a href="#" class="btn-volunteer">VOLUNTEER</a>
+        <a href="donation" class="btn-donate">DONATE</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navbar -->
+  <div class="main-navbar">
+    <div class="container navbar-container">
+      <div class="logo">
+        <a href="index"> <img src="image/matthome-01.png" alt="Logo">
+        <div class="logo-text">
+          <h1>Matthews <span>Home</span></h1>
+          <p>Group Foundation International Inc.</p></a>
+        </div>
+      </div>
+      
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span class="menu-icon"></span>
+      </button>
+      
+      <nav class="main-nav">
+        <ul>
+          <li class="dropdown">
+            <a href="index">
+              Homecare Services
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="the-residence">The Residence</a>
+              <a href="our-residential-services">Our Residential Services</a>
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a href="about">
+              About Us
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="our-story">Our Story</a>
+              <a href="leadership">Leadership</a>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#">
+              The Foundation
+              <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown-content">
+              <a href="way-to-give">Ways to Give</a>
+              <a href="event">Events</a>
+              <a href="sponsor">Sponsorships</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h2>Organizational Structure</h2>
+            <p>Our leadership hierarchy designed for effective management and compassionate care delivery</p>
+        </div>
+    </section>
+
+   <section class="structure-section">
+  <div class="container">
+    <div class="section-title">
+      <h2>Organizational Chart</h2>
+    </div>
+
+    <div class="org-chart">
+
+      <!-- Level 1: Board of Director -->
+      <ul class="org">
+        <li>
+          <div class="org-node">Board of Director</div>
+          <ul>
+            <li>
+              <div class="org-node">Atty Arnold F. Caballero<br><small>President</small></div>
+              <ul>
+                <li>
+                  <div class="org-node">Linaver M. Cane<br><small>Project Director</small></div>
+
+                  <!-- 3 Branches -->
+                  <ul>
+                    <!-- Left branch -->
+                    <li>
+                      <div class="org-node">Sanji C. Corminal<br><small>Head Caregiver</small></div>
+                      <ul>
+                        <li><div class="org-node">Lorely M. Lopez<br><small>Assistant Head - Caregiver</small></div></li>
+                        <li><div class="org-node">Racem I. Uday<br><small>Caregiver - 1</small></div></li>
+                        <li><div class="org-node">Nicolance T. Guimal<br><small>Caregiver - 1</small></div></li>
+                      </ul>
+                    </li>
+
+                    <!-- Middle branch -->
+                    <li>
+                      <div class="org-node">Rea Mae Dorothy E. Aguilar<br><small>Head Trainer</small></div>
+                      <ul>
+                        <li><div class="org-node">Frovera Rose M. Lovino<br><small>Head First Aid & Safety Officer</small></div></li>
+                      </ul>
+                    </li>
+
+                    <!-- Right branch -->
+                    <li>
+                      <div class="org-node">Jackie G. Caballero<br><small>Accounting & Finance</small></div>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+   
+<!-- Footer -->
+<footer class="custom-footer">
+  <div class="container footer-grid">
+    <div class="footer-logo-section">
+      <img src="image/matthome-011.png" alt="Matthews Home Group" class="footer-logo">
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Accessibility Information</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <hr class="footer-divider">
+  <div class="container footer-bottom-contact">
+    <div class="footer-address">
+      <p><strong>Residential &amp; Community Hospice</strong><br>
+      Matthews Home Group Foundation location Block 3 Lot 13, <br>
+     Berry Street , Phase 4, Ciudad de Esperanza</p>
+    </div>
+    <div class="footer-contact-info">
+      <div class="contact-row">
+        <div><strong>Phone:</strong> (082) 123-4567</div>
+        <div><strong>Fax:</strong> (082) 123-4568</div>
+        <div><strong>Email:</strong> <a href="mailto:communications@matthewshomefoundation.org">communications@matthewshomefoundation.org</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-copyright">
+    <p>&copy;2025 Matthews Home Group Foundation<br>
+     Matthews Home Group Foundation location Block 3 Lot 13, Berry Street , Phase 4, Ciudad de Esperanza<br>
+    </p>
+  </div>
+</footer>
+
+<script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const nav = document.querySelector('.main-nav');
+    
+    mobileMenuBtn.addEventListener('click', () => {
+        mobileMenuBtn.classList.toggle('active');
+        nav.classList.toggle('active');
+    });
+    
+    // Dropdown menu for mobile
+    document.querySelectorAll('.dropdown > a').forEach(link => {
+        link.addEventListener('click', function(e) {
+            if (window.innerWidth < 768) {
+                e.preventDefault();
+                this.parentElement.classList.toggle('active');
+            }
+        });
+    });
+</script>
+</body>
+</html>

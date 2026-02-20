@@ -3,9 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Matthews Home Group Foundation</title>
+    <meta name="description" content="The Residence - A safe and supportive home environment provided by Matthews Home Group Foundation for children and families.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://matthewshomefoundation.org/the-residence.html">
+    <meta property="og:title" content="The Residence - Matthews Home Group Foundation">
+    <meta property="og:description" content="The Residence - A safe and supportive home environment provided by Matthews Home Group Foundation for children and families.">
+    <meta property="og:image" content="https://matthewshomefoundation.org/image/logoo.png">
+    <meta property="og:site_name" content="Matthews Home Group Foundation">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://matthewshomefoundation.org/the-residence.html">
+    <meta property="twitter:title" content="The Residence - Matthews Home Group Foundation">
+    <meta property="twitter:description" content="The Residence - A safe and supportive home environment provided by Matthews Home Group Foundation for children and families.">
+    <meta property="twitter:image" content="https://matthewshomefoundation.org/image/logoo.png">
+    
+    <title>The Residence - Matthews Home Group Foundation</title>
     <link rel="stylesheet" href="style.css">
-     <link rel="icon" type="image/x-icon" href="logoo.ico">
+     <link rel="icon" type="image/x-icon" href="image/logoo.ico">
 <!-- Font Awesome CDN for brand icons (fab) -->
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
 <style>
@@ -189,7 +206,7 @@
       <div class="top-links">
         <a href="#" class="top-link">Program & Events Calendar</a>
         <a href="#" class="btn-volunteer">VOLUNTEER</a>
-        <a href="donation.php" class="btn-donate">DONATE</a>
+        <a href="donation" class="btn-donate">DONATE</a>
       </div>
     </div>
   </div>
@@ -198,10 +215,10 @@
   <div class="main-navbar">
     <div class="container navbar-container">
       <div class="logo">
-        <img src="matthome-01.png" alt="Logo">
+        <a href="index"> <img src="image/matthome-01.png" alt="Logo">
         <div class="logo-text">
           <h1>Matthews <span>Home</span></h1>
-          <p>Group Foundation International Inc.</p>
+          <p>Group Foundation International Inc.</p></a>
         </div>
       </div>
       
@@ -212,29 +229,28 @@
       <nav class="main-nav">
         <ul>
           <li class="dropdown">
-            <a href="#">
+            <a href="index">
               Homecare Services
               <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
                 <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
               </svg>
             </a>
             <div class="dropdown-content">
-              <a href="the-residence.html">The Residence</a>
-              <a href="our-residential-services.html">Our Residential Services</a>
+              <a href="the-residence">The Residence</a>
+              <a href="our-residential-services">Our Residential Services</a>
             </div>
           </li>
 
           <li class="dropdown">
-            <a href="#">
+            <a href="about">
               About Us
               <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
                 <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
               </svg>
             </a>
             <div class="dropdown-content">
-              <a href="#">Our Story</a>
-              <a href="#">Leadership</a>
-              <a href="#">Annual Reports</a>
+              <a href="our-story">Our Story</a>
+              <a href="leadership">Leadership</a>
             </div>
           </li>
           <li class="dropdown">
@@ -245,9 +261,9 @@
               </svg>
             </a>
             <div class="dropdown-content">
-              <a href="#">Ways to Give</a>
-              <a href="#">Events</a>
-              <a href="#">Sponsorships</a>
+              <a href="way-to-give">Ways to Give</a>
+              <a href="event">Events</a>
+              <a href="sponsor">Sponsorships</a>
             </div>
           </li>
         </ul>
@@ -342,9 +358,9 @@
   <div class="container">
     <h2>Let's walk the journey together.</h2>
     <div class="cta-buttons">
-      <a href="#contact" class="btn btn-yellow">Contact Us</a>
-      <a href="#donate" class="btn btn-yellow">Donate Today</a>
-      <a href="#volunteer" class="btn btn-yellow">Get Involved</a>
+      <a href="about.html#contact" class="btn btn-yellow">Contact Us</a>
+      <a href="donation.php" class="btn btn-yellow">Donate Today</a>
+      <a href="sponsor.html" class="btn btn-yellow">Get Involved</a>
     </div>
   </div>
 </section>
@@ -352,12 +368,12 @@
 <footer class="custom-footer">
   <div class="container footer-grid">
     <div class="footer-logo-section">
-      <img src="matthome-011.png" alt="Matthews Home Group" class="footer-logo">
+      <img src="image/matthome-011.png" alt="Matthews Home Group" class="footer-logo">
       <div class="social-icons">
-        <a href="#"><i class="fab fa-facebook-f"></i></a>
-        <a href="#"><i class="fab fa-instagram"></i></a>
-        <a href="#"><i class="fab fa-twitter"></i></a>
-        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
       </div>
     </div>
     <div class="footer-links">
@@ -377,9 +393,9 @@
     </div>
     <div class="footer-contact-info">
       <div class="contact-row">
-        <div><strong>Phone:</strong> </div>
-        <div><strong>Fax:</strong></div>
-        <div><strong>Email:</strong> <a href="mailto:communications@matthews.house"></a></div>
+        <div><strong>Phone:</strong> (082) 123-4567</div>
+        <div><strong>Fax:</strong> (082) 123-4568</div>
+        <div><strong>Email:</strong> <a href="mailto:communications@matthewshomefoundation.org">communications@matthewshomefoundation.org</a></div>
       </div>
     </div>
   </div>

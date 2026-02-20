@@ -3,11 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Matthews Home Group Foundation - Providing support, care, and opportunities for children and families in need. Join us in making a difference.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://matthewshomefoundation.org/">
+    <meta property="og:title" content="Matthews Home Group Foundation">
+    <meta property="og:description" content="Matthews Home Group Foundation - Providing support, care, and opportunities for children and families in need. Join us in making a difference.">
+    <meta property="og:image" content="https://matthewshomefoundation.org/image/logoo.png">
+    <meta property="og:site_name" content="Matthews Home Group Foundation">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://matthewshomefoundation.org/">
+    <meta property="twitter:title" content="Matthews Home Group Foundation">
+    <meta property="twitter:description" content="Matthews Home Group Foundation - Providing support, care, and opportunities for children and families in need. Join us in making a difference.">
+    <meta property="twitter:image" content="https://matthewshomefoundation.org/image/logoo.png">
+    
     <title>Matthews Home Group Foundation</title>
-    <link rel="icon" type="image/x-icon" href="logoo.ico">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="image/logoo.ico">
+    
+    <!-- Preconnect to external domains for faster loading -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="style.css" as="style">
+    <link rel="preload" href="image/matthome-01.png" as="image">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="style.css">
   <style>
     .foundation-cover {
   position: relative;
@@ -58,7 +90,255 @@
 }
 
 
+ /* Organizational Structure */
+      .structure-section {
+            padding: 5rem 0;
+            background-color: var(--light);
+        }
 
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary);
+        }
+
+        .org-chart {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+
+        .org-level {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            width: 100%;
+            position: relative;
+        }
+
+        .org-level.ceo {
+            margin-bottom: 4rem;
+        }
+
+        .org-level.directors {
+            margin-bottom: 4rem;
+        }
+
+        .org-level.department-heads {
+            margin-bottom: 4rem;
+        }
+
+        .org-level.care-team {
+            margin-bottom: 4rem;
+        }
+
+        .org-node {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            min-width: 200px;
+            position: relative;
+            transition: var(--transition);
+            z-index: 2;
+        }
+
+        .org-node:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .org-node.ceo-node {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+        }
+
+        .org-node.ceo-node .node-position {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .org-node.director-node {
+            background: linear-gradient(135deg, var(--secondary) 0%, #ffa766 100%);
+            color: white;
+        }
+
+        .org-node.director-node .node-position {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .node-name {
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .node-position {
+            color: var(--secondary);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .org-node.ceo-node .node-position,
+        .org-node.director-node .node-position {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+.section-title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-title h2 {
+  font-size: 2.5rem;
+  color: #143e73;
+  margin-bottom: 1rem;
+  position: relative;
+  display: inline-block;
+}
+
+.org {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  text-align: center;
+}
+
+.org ul {
+  padding-top: 20px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.org li {
+  list-style-type: none;
+  text-align: center;
+  position: relative;
+  padding: 20px 10px 0 10px;
+}
+
+/* Connectors */
+.org li::before, .org li::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  border-top: 2px solid #333;
+  width: 50%;
+  height: 20px;
+}
+
+.org li::before {
+  left: 0;
+  border-right: 2px solid #333;
+}
+
+.org li::after {
+  right: 0;
+  border-left: 2px solid #333;
+}
+
+.org li:only-child::after, 
+.org li:only-child::before {
+  display: none;
+}
+
+.org li:only-child { 
+  padding-top: 0; 
+}
+
+.org li:first-child::before, 
+.org li:last-child::after {
+  border: none;
+}
+
+.org li:last-child::before {
+  border-right: 2px solid #333;
+  border-radius: 0 5px 0 0;
+}
+
+.org li:first-child::after {
+  border-left: 2px solid #333;
+  border-radius: 5px 0 0 0;
+}
+
+/* Node Style */
+.org-node {
+  background-color: #173f73;
+  color: #fff;
+  border-radius: 40px;
+  display: inline-block;
+  padding: 12px 25px;
+  font-weight: 600;
+  min-width: 220px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.org-node small {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: #dfe7f3;
+}
+
+.org li ul::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  border-left: 2px solid #333;
+  height: 20px;
+}
+
+        /* Connectors */
+        .connector {
+            position: absolute;
+            background-color: var(--gray);
+            opacity: 0.3;
+            z-index: 1;
+        }
+
+        .connector.vertical {
+            width: 2px;
+            height: 40px;
+            bottom: -40px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .connector.horizontal {
+            height: 2px;
+            width: 100px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+.container-org-chart {
+   width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+}
   </style>
 </head>
 <body>
@@ -74,7 +354,7 @@
       <div class="top-links">
         <a href="#" class="top-link">Program & Events Calendar</a>
         <a href="#" class="btn-volunteer">VOLUNTEER</a>
-        <a href="donation.php" class="btn-donate">DONATE</a>
+        <a href="donation" class="btn-donate">DONATE</a>
       </div>
     </div>
   </div>
@@ -83,10 +363,10 @@
   <div class="main-navbar">
     <div class="container navbar-container">
       <div class="logo">
-        <img src="matthome-01.png" alt="Logo">
+       <a href="index"> <img src="image/matthome-01.png" alt="Logo" loading="eager" width="150" height="60">
         <div class="logo-text">
           <h1>Matthews <span>Home</span></h1>
-          <p>Group Foundation International Inc.</p>
+          <p>Group Foundation International Inc.</p></a>
         </div>
       </div>
       
@@ -97,29 +377,28 @@
       <nav class="main-nav">
         <ul>
           <li class="dropdown">
-            <a href="#">
+            <a href="index">
               Homecare Services
               <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
                 <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
               </svg>
             </a>
             <div class="dropdown-content">
-              <a href="the-residence.html">The Residence</a>
-              <a href="our-residential-services.html">Our Residential Services</a>
+              <a href="the-residence">The Residence</a>
+              <a href="our-residential-services">Our Residential Services</a>
             </div>
           </li>
 
           <li class="dropdown">
-            <a href="#">
+            <a href="about">
               About Us
               <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
                 <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
               </svg>
             </a>
             <div class="dropdown-content">
-              <a href="#">Our Story</a>
-              <a href="#">Leadership</a>
-              <a href="#">Annual Reports</a>
+              <a href="our-story">Our Story</a>
+              <a href="leadership">Leadership</a>
             </div>
           </li>
           <li class="dropdown">
@@ -130,9 +409,9 @@
               </svg>
             </a>
             <div class="dropdown-content">
-              <a href="way-to-give.html">Ways to Give</a>
-              <a href="event.html">Events</a>
-              <a href="sponsor.html">Sponsorships</a>
+              <a href="way-to-give">Ways to Give</a>
+              <a href="event">Events</a>
+              <a href="sponsor">Sponsorships</a>
             </div>
           </li>
         </ul>
@@ -163,7 +442,7 @@
       duly registered under <strong>Securities and Exchange Commission</strong>.
     </p>
 
-    <a href="#donate" class="btn-donate">Donate Now</a>
+    <a href="donate" class="btn-donate">Donate Now</a>
   </div>
 </section>
 
@@ -174,29 +453,29 @@
     <div class="care-grid">
       <div class="care-card">
         <div class="icon">
-          <img src="image/volunteer.png" alt="Donate Icon">
+          <img src="image/donate.gif" alt="Donate Icon" loading="lazy" width="80" height="80">
         </div>
         <h3>Donate</h3>
         <p>Support Matthews Home Group Foundation and your community by making a one-time or monthly donation today! Monthly donations provide consistent funds that enable us to plan ahead for the benefit of our residents, their families, and our community.</p>
-        <a href="donation.php" class="btn btn-care">DONATE</a>
+        <a href="donation" class="btn btn-care">DONATE</a>
       </div>
 
       <div class="care-card">
         <div class="icon">
-          <img src="image/ngo.png" alt="Memory Icon">
+          <img src="image/shelter.gif" alt="Memory Icon" loading="lazy" width="80" height="80">
         </div>
         <h3>Donate for Home Building</h3>
         <p>Matthews Home Group desires the need to permanently put up a fix home for its residents and planning to acquire a house and lot intended to be its main facility and residence.</p>
-        <a href="donation.php" class="btn btn-care">DONATE FOR HOUSING</a>
+        <a href="donation" class="btn btn-care">DONATE FOR HOUSING</a>
       </div>
 
       <div class="care-card">
         <div class="icon">
-          <img src="image/help.png" alt="Flower Wall Icon">
+          <img src="image/clothes-donation.gif" alt="Flower Wall Icon" loading="lazy" width="80" height="80">
         </div>
         <h3>Purchase an Apparel</h3>
         <p>Matthews Home Group designed apparels in the reception area is not only breathtakingly beautiful, it also has special meaning here at Matthews. These apparels are meant to advertise Matthews home and its services.</p>
-        <a href="#" class="btn btn-care">PURCHASE AN APPAREL</a>
+        <a href="donation" class="btn btn-care">PURCHASE AN APPAREL</a>
       </div>
     </div>
   </div>
@@ -206,7 +485,7 @@
 <section class="impact-donation">
   <div class="container impact-container">
     <div class="impact-left">
-      <img src="image/graphics.png" alt="Donation Impact Pie Chart">
+      <img src="image/graphics.png" alt="Donation Impact Pie Chart" loading="lazy" width="600" height="400">
     </div>
     <div class="impact-right">
       <h2 class="section-title text-left" style="color: white;">Impact of Your Donation</h2>
@@ -240,7 +519,7 @@
 <section class="fundraising-events">
   <div class="container events-container">
     <div class="events-image">
-      <img src="image/man-holding-coins-palm.jpg" alt="Fundraising Dinner Setup">
+      <img src="image/man-holding-coins-palm.jpg" alt="Fundraising Dinner Setup" loading="lazy" width="800" height="600">
     </div>
     <div class="events-content">
       <h2>Attend our <strong>Fundraising Events</strong></h2>
@@ -249,16 +528,56 @@
     </div>
   </div>
 </section>
+<section class="structure-section">
+  <div class="container-org-chart">
+    <div class="section-title">
+      <h2>Organizational Chart</h2>
+    </div>
 
-<!-- Board of Directors Section -->
-<section class="board-directors">
-  <div class="container">
-    <p class="board-label">ORGANIZATIONAL STRUCTURE</p>
-    <h2 class="section-title">Matthews Home Group Foundation</h2>
-    <div class="board-grid">
-      <div class="org-chart">
-        <img src="image/matthewhomegroupfoundation.png" alt="Organizational Structure of Matthews Home Group Foundation">
-      </div>
+    <div class="">
+
+      <!-- Level 1: Board of Director -->
+      <ul class="org">
+        <li>
+          <div class="org-node">Board of Director</div>
+          <ul>
+            <li>
+              <div class="org-node">Atty Arnold F. Caballero<br><small>President</small></div>
+              <ul>
+                <li>
+                  <div class="org-node">Linaver M. Cane<br><small>Project Director</small></div>
+
+                  <!-- 3 Branches -->
+                  <ul>
+                    <!-- Left branch -->
+                    <li>
+                      <div class="org-node">Sanji C. Corminal<br><small>Head Caregiver</small></div>
+                      <ul>
+                        <li><div class="org-node">Lorely M. Lopez<br><small>Assistant Head - Caregiver</small></div></li>
+                        <li><div class="org-node">Racem I. Uday<br><small>Caregiver - 1</small></div></li>
+                        <li><div class="org-node">Nicolance T. Guimal<br><small>Caregiver - 1</small></div></li>
+                      </ul>
+                    </li>
+
+                    <!-- Middle branch -->
+                    <li>
+                      <div class="org-node">Rea Mae Dorothy E. Aguilar<br><small>Head Trainer</small></div>
+                      <ul>
+                        <li><div class="org-node">Frovera Rose M. Lovino<br><small>Head First Aid & Safety Officer</small></div></li>
+                      </ul>
+                    </li>
+
+                    <!-- Right branch -->
+                    <li>
+                      <div class="org-node">Jackie G. Caballero<br><small>Accounting & Finance</small></div>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
     </div>
   </div>
 </section>
@@ -282,9 +601,9 @@
   <div class="container">
     <h2>Let's walk the journey together.</h2>
     <div class="cta-buttons">
-      <a href="#contact" class="btn btn-accent">Contact Us</a>
-      <a href="#donate" class="btn btn-accent">Donate Today</a>
-      <a href="#volunteer" class="btn btn-accent">Get Involved</a>
+      <a href="about.html#contact" class="btn btn-accent">Contact Us</a>
+      <a href="donation.php" class="btn btn-accent">Donate Today</a>
+      <a href="sponsor.html" class="btn btn-accent">Get Involved</a>
     </div>
   </div>
 </section>
@@ -293,12 +612,12 @@
 <footer class="custom-footer">
   <div class="container footer-grid">
     <div class="footer-logo-section">
-      <img src="matthome-011.png" alt="Matthews Home Group" class="footer-logo">
+      <img src="image/matthome-011.png" alt="Matthews Home Group" class="footer-logo" loading="lazy" width="150" height="60">
       <div class="social-icons">
-        <a href="#"><i class="fab fa-facebook-f"></i></a>
-        <a href="#"><i class="fab fa-instagram"></i></a>
-        <a href="#"><i class="fab fa-twitter"></i></a>
-        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
       </div>
     </div>
     <div class="footer-links">
@@ -318,9 +637,9 @@
     </div>
     <div class="footer-contact-info">
       <div class="contact-row">
-        <div><strong>Phone:</strong> </div>
-        <div><strong>Fax:</strong></div>
-        <div><strong>Email:</strong> <a href="mailto:communications@matthews.house"></a></div>
+        <div><strong>Phone:</strong> (082) 123-4567</div>
+        <div><strong>Fax:</strong> (082) 123-4568</div>
+        <div><strong>Email:</strong> <a href="mailto:communications@matthewshomefoundation.org">communications@matthewshomefoundation.org</a></div>
       </div>
     </div>
   </div>
@@ -331,25 +650,30 @@
   </div>
 </footer>
 
-<script>
-    // Mobile Menu Toggle
-    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
-    const nav = document.querySelector('.main-nav');
-    
-    mobileMenuBtn.addEventListener('click', () => {
-        mobileMenuBtn.classList.toggle('active');
-        nav.classList.toggle('active');
-    });
-    
-    // Dropdown menu for mobile
-    document.querySelectorAll('.dropdown > a').forEach(link => {
-        link.addEventListener('click', function(e) {
-            if (window.innerWidth < 768) {
-                e.preventDefault();
-                this.parentElement.classList.toggle('active');
-            }
+<script defer>
+    // Mobile Menu Toggle - Optimized with IIFE
+    (function() {
+        'use strict';
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const nav = document.querySelector('.main-nav');
+        
+        if (mobileMenuBtn && nav) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenuBtn.classList.toggle('active');
+                nav.classList.toggle('active');
+            });
+        }
+        
+        // Dropdown menu for mobile
+        document.querySelectorAll('.dropdown > a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                if (window.innerWidth < 768) {
+                    e.preventDefault();
+                    this.parentElement.classList.toggle('active');
+                }
+            });
         });
-    });
+    })();
 </script>
 </body>
 </html>
